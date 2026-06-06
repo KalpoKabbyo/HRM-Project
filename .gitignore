@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific
+.env
+backend/.env
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Docker
+docker-volumes/
+data/
